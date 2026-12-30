@@ -1,0 +1,21 @@
+{
+  "key_id": "K41",
+  "generation": 1,
+  "salt": "39ce11e21ef3edf8a9138d48597c1cdb",
+  "owner_name": "陈",
+  "owner_uid": "e6cd3eea-d77b-4424-b508-0bf006b24474",
+  "base_fp": "8ffe6889989e",
+  "server_repo": "lixinyu-husn/cloud-open-23",
+  "envelope": "keys/K41-gen1.enc",
+  "cron": "40 */2 * * *",
+  "concurrency_group": "eternal-K41",
+  "triad_group": "T14",
+  "triad_role": "B",
+  "peers": [
+    "K40",
+    "K42",
+    "K49",
+    "K50"
+  ],
+  "credential_status": "pending_relogin"
+}
